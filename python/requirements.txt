@@ -1,0 +1,8 @@
+xlwt
+xlutils
+openpyxl
+gurobipy
+auto-py-to-exe
+numpy
+python-dateutil
+PyQt5
